@@ -1,0 +1,29 @@
+---
+import { copy, site, t, type Locale } from "../i18n/site";
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const { org } = site;
+const labelClass = "text-xs font-semibold uppercase tracking-wider text-lam";
+---
+
+<dl class="m-0 grid content-start self-start gap-4 text-sm">
+  <div>
+    <dt class={labelClass}>{t(copy.foundation.einLabel, locale)}</dt>
+    <dd class="m-0 mt-1 font-semibold tabular-nums">{org.ein}</dd>
+  </div>
+  <div>
+    <dt class={labelClass}>{t(copy.foundation.addressLabel, locale)}</dt>
+    <dd class="m-0 mt-1">
+      <address class="not-italic">
+        {org.legalName}<br />
+        {org.street}<br />
+        {org.city}, {org.region} {org.postalCode}<br />
+        {t(org.country, locale)}
+      </address>
+    </dd>
+  </div>
+</dl>

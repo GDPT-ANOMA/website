@@ -26,6 +26,24 @@ export const site = {
     en: ["Gardena, CA 90249"],
     vi: ["Gardena, CA 90249"],
   },
+  /**
+   * Registered nonprofit details, shown on the About page. Must stay visible:
+   * Google for Nonprofits verifies the domain against the Charity ID, street
+   * address, and mission statement shown here.
+   */
+  org: {
+    legalName: "Van Hanh Foundation",
+    ein: "30-1001905",
+    street: "14867 Spinning Ave",
+    city: "Gardena",
+    region: "CA",
+    postalCode: "90249",
+    country: { en: "United States", vi: "Hoa Kỳ" },
+    mission: {
+      en: "Van Hanh Foundation is dedicated to enriching the lives of Vietnamese-American youth and the broader community through Buddhist teachings, Vietnamese language and cultural preservation, educational enrichment, and community service. We strive to foster personal and spiritual growth, compassion, harmony, and a lifelong commitment to serving others.",
+      vi: "Quỹ Vạn Hạnh tận tâm làm phong phú đời sống của giới trẻ Việt Mỹ và cộng đồng qua giáo lý Phật pháp, việc bảo tồn tiếng Việt và văn hóa Việt, các chương trình bồi dưỡng giáo dục, và công tác phục vụ cộng đồng. Chúng tôi mong vun bồi sự trưởng thành về nhân cách và tâm linh, lòng từ bi, sự hòa hợp, và tinh thần phục vụ tha nhân suốt đời.",
+    },
+  },
   sunday: {
     en: "Sundays · 9:00 AM–2:00 PM",
     vi: "Chủ Nhật · 9:00 sáng–2:00 chiều",
@@ -200,6 +218,16 @@ export const copy = {
     },
     home: { en: "Home", vi: "Trang chủ" },
     schedule: { en: "Schedule", vi: "Lịch" },
+  },
+  foundation: {
+    title: { en: "Vạn Hạnh Foundation", vi: "Quỹ Vạn Hạnh" },
+    missionLabel: { en: "Our mission", vi: "Sứ mệnh" },
+    relation: {
+      en: "GĐPT Anôma is a youth program of Van Hanh Foundation, a registered nonprofit organization.",
+      vi: "GĐPT Anôma là chương trình thanh thiếu niên của Quỹ Vạn Hạnh (Van Hanh Foundation), một tổ chức bất vụ lợi đã đăng ký.",
+    },
+    einLabel: { en: "Charity ID (EIN)", vi: "Mã số tổ chức (EIN)" },
+    addressLabel: { en: "Address", vi: "Địa chỉ" },
   },
   footer: {
     mission: {

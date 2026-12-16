@@ -10,6 +10,24 @@ import {
   type Locale,
 } from "../i18n/site";
 
+const orgJsonLd = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "NGO",
+  name: site.org.legalName,
+  alternateName: site.foundation.vi,
+  taxID: site.org.ein,
+  description: site.org.mission.en,
+  email: site.email,
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: site.org.street,
+    addressLocality: site.org.city,
+    addressRegion: site.org.region,
+    postalCode: site.org.postalCode,
+    addressCountry: "US",
+  },
+});
+
 interface Props {
   title: string;
   description?: string;
@@ -72,6 +90,7 @@ const htmlLang = locale === "vi" ? "vi" : "en";
     />
     <ClientRouter />
     <title>{title}</title>
+    <script is:inline type="application/ld+json" set:html={orgJsonLd} />
   </head>
   <body>
     <a
