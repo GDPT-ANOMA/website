@@ -1,5 +1,6 @@
 ---
 import Layout from "../../layouts/Layout.astro";
+import FoundationDetails from "../../components/FoundationDetails.astro";
 import { copy, site, t } from "../../i18n/site";
 
 const locale = "vi" as const;
@@ -30,5 +31,22 @@ const lang = "vi";
     </ul>
 
     <p class="mt-10 mb-0 max-w-xl" lang={lang}>{t(copy.about.anthem, locale)}</p>
+
+    <section
+      class="mt-[var(--space-section)] border-t border-rule pt-10 grid gap-8 md:grid-cols-[2fr_1fr]"
+      aria-labelledby="foundation"
+    >
+      <div>
+        <h2 id="foundation" class="text-xl font-bold m-0 mb-4" lang="vi">
+          {t(copy.foundation.title, locale)}
+        </h2>
+        <h3 class="text-xs font-semibold uppercase tracking-wider text-lam m-0 mb-2" lang={lang}>
+          {t(copy.foundation.missionLabel, locale)}
+        </h3>
+        <p class="m-0" lang={lang}>{t(site.org.mission, locale)}</p>
+        <p class="m-0 mt-4 text-lam-deep" lang={lang}>{t(copy.foundation.relation, locale)}</p>
+      </div>
+      <FoundationDetails locale={locale} />
+    </section>
   </main>
 </Layout>
